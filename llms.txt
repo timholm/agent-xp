@@ -1,0 +1,12 @@
+# agent-xp
+
+> Retrieval-augmented experience learning framework for LLM agents that stores, retrieves, and selects past task execution trajectories for similarity-based querying and LoRA fine-tuning export.
+
+## Docs
+
+- [README](README.md): Overview, install, usage, API reference
+- [SPEC](SPEC.md): Original requirements and design
+- [agent_xp.py](agent_xp.py): Core module — data structures (Step, Trajectory), ExperienceStore with TF-based similarity search, TrajectorySelector with four selection strategies, LoRAExporter for fine-tuning dataset generation, and AgentXP top-level facade
+- [test_agent_xp.py](test_agent_xp.py): Pytest test suite covering all classes, strategies, persistence, edge cases
+- [pyproject.toml](pyproject.toml): Python project configuration (requires Python 3.11+)
+- [Makefile](Makefile): Build commands — make test, make lint
